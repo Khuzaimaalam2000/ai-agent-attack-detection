@@ -1,0 +1,4 @@
+Trials evaluated: 270
+Point estimate -- detected AT OR BEFORE true onset: RF=92.963%, XGBoost=97.037%, diff=+4.074%
+Bootstrap (2000 resamples) 95% CI on (XGBoost - RF) 'at-or-before-onset' rate difference: [+1.111%, +7.407%]
+If this interval contains 0, 'XGBoost detects earlier' is not statistically supported by this sample size.

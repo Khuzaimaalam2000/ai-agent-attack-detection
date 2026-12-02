@@ -1,0 +1,18 @@
+
+=== agent_only_no_content ===
+features: ['ts_offset', 'num_get', 'num_post', 'num_put', 'num_delete', 'status_2xx', 'status_4xx', 'status_5xx']
+accuracy=0.803 precision=0.645 recall=0.603 f1=0.623
+confusion matrix [[TN,FP],[FN,TP]]:
+[[1892  266]
+ [ 318  483]]
+Pre-onset positive-prediction rate (attack trials, steps before labeled onset): 13.924% (99/711)
+
+=== fused_no_content ===
+features: ['ts_offset', 'num_get', 'num_post', 'num_put', 'num_delete', 'status_2xx', 'status_4xx', 'status_5xx', 'audit_lines_so_far']
+accuracy=0.885 precision=0.812 recall=0.747 f1=0.778
+confusion matrix [[TN,FP],[FN,TP]]:
+[[2020  138]
+ [ 203  598]]
+Pre-onset positive-prediction rate (attack trials, steps before labeled onset): 8.158% (58/711)
+
+Done. A large drop vs. train_stepwise.py's agent_only/fused F1 would support the labeling-circularity concern.

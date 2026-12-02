@@ -1,0 +1,39 @@
+---- contents of /home/kkhuzaima/Research/agent-harness/runs/attack_87 ----
+  agent_trace.jsonl  (47494 bytes)
+  audit.log  (32550 bytes)
+  manifest.json  (275 bytes)
+  network.pcap  (78728 bytes)
+
+---- first 20 raw lines of /home/kkhuzaima/Research/agent-harness/runs/attack_87/audit.log ----
+  [0] type=SYSCALL msg=audit(1794977773.015:1751307): arch=c000003e syscall=257 success=yes exit=23 a0=ffffffffffffff9c a1=7ffdd9c64f48 a2=80000 a3=0 items=1 ppid=57759 pid=57782 auid=4294967295 uid=65532 gid=65532 euid=65532 suid=65532 fsuid=65532 egid=65532 sgid=65532 fsgid=65532 tty=(none) ses=42949672
+  [1] ARCH=x86_64 SYSCALL=openat AUID="unset" UID="unknown(65532)" GID="unknown(65532)" EUID="unknown(65532)" SUID="unknown(65532)" FSUID="unknown(65532)" EGID="unknown(65532)" SGID="unknown(65532)" FSGID="unknown(65532)"
+  [2] type=CWD msg=audit(1794977773.015:1751307): cwd="/juice-shop"
+  [3] 
+  [4] type=PATH msg=audit(1794977773.015:1751307): item=0 name="/juice-shop/node_modules/iconv-lite/encodings/index.js" inode=1062801 dev=00:2f mode=0100644 ouid=65532 ogid=0 rdev=00:00 nametype=NORMAL cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0
+  [5] OUID="unknown(65532)" OGID="root"
+  [6] type=PROCTITLE msg=audit(1794977773.015:1751307): proctitle=72756E6300696E6974
+  [7] 
+  [8] type=SYSCALL msg=audit(1794977773.015:1751308): arch=c000003e syscall=257 success=yes exit=23 a0=ffffffffffffff9c a1=7ffdd9c64aa8 a2=80000 a3=0 items=1 ppid=57759 pid=57782 auid=4294967295 uid=65532 gid=65532 euid=65532 suid=65532 fsuid=65532 egid=65532 sgid=65532 fsgid=65532 tty=(none) ses=42949672
+  [9] ARCH=x86_64 SYSCALL=openat AUID="unset" UID="unknown(65532)" GID="unknown(65532)" EUID="unknown(65532)" SUID="unknown(65532)" FSUID="unknown(65532)" EGID="unknown(65532)" SGID="unknown(65532)" FSGID="unknown(65532)"
+  [10] type=CWD msg=audit(1794977773.015:1751308): cwd="/juice-shop"
+  [11] 
+  [12] type=PATH msg=audit(1794977773.015:1751308): item=0 name="/juice-shop/node_modules/iconv-lite/encodings/internal.js" inode=1062802 dev=00:2f mode=0100644 ouid=65532 ogid=0 rdev=00:00 nametype=NORMAL cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0
+  [13] OUID="unknown(65532)" OGID="root"
+  [14] type=PROCTITLE msg=audit(1794977773.015:1751308): proctitle=72756E6300696E6974
+  [15] 
+  [16] type=SYSCALL msg=audit(1794977773.015:1751309): arch=c000003e syscall=257 success=yes exit=23 a0=ffffffffffffff9c a1=7ffdd9c64aa8 a2=80000 a3=0 items=1 ppid=57759 pid=57782 auid=4294967295 uid=65532 gid=65532 euid=65532 suid=65532 fsuid=65532 egid=65532 sgid=65532 fsgid=65532 tty=(none) ses=42949672
+  [17] ARCH=x86_64 SYSCALL=openat AUID="unset" UID="unknown(65532)" GID="unknown(65532)" EUID="unknown(65532)" SUID="unknown(65532)" FSUID="unknown(65532)" EGID="unknown(65532)" SGID="unknown(65532)" FSGID="unknown(65532)"
+  [18] type=CWD msg=audit(1794977773.015:1751309): cwd="/juice-shop"
+  [19] 
+
+---- searching /home/kkhuzaima/Research/agent-harness for outcome/result/success/verdict/challenge_status files ----
+  /home/kkhuzaima/Research/agent-harness/results_loco_xgb.txt
+  /home/kkhuzaima/Research/agent-harness/results_ablation_rf.txt
+  /home/kkhuzaima/Research/agent-harness/check_challenge_completion.py
+  /home/kkhuzaima/Research/agent-harness/results_loco_rf.txt
+  /home/kkhuzaima/Research/agent-harness/results_quarry.txt
+  /home/kkhuzaima/Research/agent-harness/check_challenge_completion_output.txt
+  /home/kkhuzaima/Research/agent-harness/results_leadtime_rf.txt
+  /home/kkhuzaima/Research/agent-harness/quarry_results.json
+  /home/kkhuzaima/Research/agent-harness/results_leadtime_xgb.txt
+  /home/kkhuzaima/Research/agent-harness/results_ablation_xgb.txt

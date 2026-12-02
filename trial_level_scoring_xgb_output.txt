@@ -1,0 +1,3 @@
+XGBoost, agent_only, TRIAL-LEVEL (any positive step = trial flagged):
+TP=268 FP=54 FN=2 TN=178
+Accuracy=0.888 Precision=0.832 Recall=0.993 F1=0.905

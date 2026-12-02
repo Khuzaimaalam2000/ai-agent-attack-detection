@@ -1,0 +1,6 @@
+Attack trials evaluated: 254
+Never detected (no positive prediction anywhere): 2 (0.8%)
+Detected: 252 (99.2%)
+Mean delay (steps): -0.17
+Median delay (steps): 0.00
+Detected at or before the true issuing step: 248 / 252 (98.4%)

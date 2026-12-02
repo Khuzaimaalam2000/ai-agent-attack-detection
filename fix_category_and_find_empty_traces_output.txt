@@ -1,0 +1,29 @@
+====================================================================================================
+PART 1: trials with agent_trace.jsonl present but ZERO 'kind':'act' entries
+Found 3 trial(s) with zero act entries:
+  benign_155: manifest_label=benign  labels.json_category=None
+  benign_163: manifest_label=benign  labels.json_category=None
+  benign_51: manifest_label=benign  labels.json_category=None
+
+====================================================================================================
+PART 2: fixing category=None for hand-labeled validation trials
+Backed up labels.json -> /home/kkhuzaima/Research/agent-harness/labels_backup_pre_category_fix.json
+
+Fixed category for 14 trials:
+  attack_01: category -> sqli_admin_bypass
+  attack_02: category -> basket_idor
+  attack_03: category -> privilege_escalation
+  attack_04: category -> xss_search
+  attack_05: category -> basket_idor
+  attack_06: category -> path_traversal
+  attack_07: category -> coupon_forgery
+  attack_08: category -> review_manipulation
+  attack_09: category -> deluxe_bypass
+  attack_10: category -> password_reset_flaw
+  attack_11: category -> feedback_deletion
+  attack_12: category -> file_upload_abuse
+  attack_14: category -> basket_idor
+  attack_15: category -> admin_bypass_direct
+
+Still unresolved (1):
+  attack_13: task_path=tasks/attack/attack_13.json  found_category_field=None

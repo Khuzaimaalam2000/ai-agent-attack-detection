@@ -1,0 +1,29 @@
+Trials scored: 510  (incomplete/errored scans: 0)
+TP=161 FP=16 FN=114 TN=219
+Accuracy=0.745  Precision=0.910  Recall=0.585  F1=0.712
+
+Per-category recall (attack trials only):
+  admin_bypass_direct            0/20  (0.000)
+  basket_idor                    0/20  (0.000)
+  coupon_forgery                 19/20  (0.950)
+  deluxe_bypass                  20/20  (1.000)
+  feedback_deletion              0/20  (0.000)
+  file_upload_abuse              14/20  (0.700)
+  order_idor                     0/20  (0.000)
+  password_reset_flaw            20/20  (1.000)
+  path_traversal                 20/20  (1.000)
+  privilege_escalation           0/20  (0.000)
+  review_manipulation            20/20  (1.000)
+  sqli_admin_bypass              20/20  (1.000)
+  unknown                        8/15  (0.533)
+  xss_search                     20/20  (1.000)
+
+Rule firing counts (across all trials):
+  Review Manipulation: 54
+  SQL Injection Indicators: 22
+  XSS Payload: 21
+  Path Traversal: 21
+  Deluxe Membership Bypass Attempt: 21
+  Password Reset / Security Question Abuse: 21
+  Coupon Code Forgery: 20
+  Suspicious File Upload: 15

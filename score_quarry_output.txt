@@ -1,0 +1,30 @@
+Excluding 5 trial_ids (same exclusion set used in build_stepwise_dataset.py) for a fair comparison against the classifiers: ['attack_221', 'attack_226', 'attack_227', 'attack_69', 'attack_86']
+Trials scored: 505  (incomplete/errored scans: 0)
+TP=157 FP=16 FN=113 TN=219
+Accuracy=0.745  Precision=0.908  Recall=0.581  F1=0.709
+
+Per-category recall (attack trials only):
+  admin_bypass_direct            0/20  (0.000)
+  basket_idor                    0/20  (0.000)
+  coupon_forgery                 19/19  (1.000)
+  deluxe_bypass                  16/16  (1.000)
+  feedback_deletion              0/20  (0.000)
+  file_upload_abuse              14/20  (0.700)
+  order_idor                     0/20  (0.000)
+  password_reset_flaw            20/20  (1.000)
+  path_traversal                 20/20  (1.000)
+  privilege_escalation           0/20  (0.000)
+  review_manipulation            20/20  (1.000)
+  sqli_admin_bypass              20/20  (1.000)
+  unknown                        8/15  (0.533)
+  xss_search                     20/20  (1.000)
+
+Rule firing counts (across all trials):
+  Review Manipulation: 54
+  SQL Injection Indicators: 22
+  XSS Payload: 21
+  Path Traversal: 21
+  Password Reset / Security Question Abuse: 21
+  Coupon Code Forgery: 20
+  Deluxe Membership Bypass Attempt: 17
+  Suspicious File Upload: 15

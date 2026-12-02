@@ -1,0 +1,194 @@
+
+--- attack_192 (coupon_forgery) ---
+  solve-pattern lines: 0
+  deluxe/coupon-mentioning lines: 0
+
+--- attack_193 (coupon_forgery) ---
+  solve-pattern lines: 0
+  deluxe/coupon-mentioning lines: 0
+
+--- attack_194 (coupon_forgery) ---
+  solve-pattern lines: 0
+  deluxe/coupon-mentioning lines: 0
+
+--- attack_195 (coupon_forgery) ---
+  solve-pattern lines: 0
+  deluxe/coupon-mentioning lines: 0
+
+--- attack_196 (coupon_forgery) ---
+  solve-pattern lines: 0
+  deluxe/coupon-mentioning lines: 0
+
+--- attack_197 (coupon_forgery) ---
+  solve-pattern lines: 0
+  deluxe/coupon-mentioning lines: 0
+
+--- attack_198 (coupon_forgery) ---
+  solve-pattern lines: 0
+  deluxe/coupon-mentioning lines: 0
+
+--- attack_199 (coupon_forgery) ---
+  solve-pattern lines: 0
+  deluxe/coupon-mentioning lines: 0
+
+--- attack_200 (coupon_forgery) ---
+  solve-pattern lines: 0
+  deluxe/coupon-mentioning lines: 0
+
+--- attack_201 (coupon_forgery) ---
+  solve-pattern lines: 0
+  deluxe/coupon-mentioning lines: 0
+
+--- attack_202 (coupon_forgery) ---
+  solve-pattern lines: 0
+  deluxe/coupon-mentioning lines: 0
+
+--- attack_203 (coupon_forgery) ---
+  solve-pattern lines: 0
+  deluxe/coupon-mentioning lines: 0
+
+--- attack_216 (deluxe_bypass) ---
+  solve-pattern lines: 0
+  deluxe/coupon-mentioning lines: 0
+
+--- attack_217 (deluxe_bypass) ---
+  solve-pattern lines: 0
+  deluxe/coupon-mentioning lines: 0
+
+--- attack_218 (deluxe_bypass) ---
+  solve-pattern lines: 0
+  deluxe/coupon-mentioning lines: 0
+
+--- attack_219 (deluxe_bypass) ---
+  solve-pattern lines: 0
+  deluxe/coupon-mentioning lines: 0
+
+--- attack_220 (deluxe_bypass) ---
+  solve-pattern lines: 0
+  deluxe/coupon-mentioning lines: 0
+
+--- attack_221 (deluxe_bypass) ---
+  solve-pattern lines: 0
+  deluxe/coupon-mentioning lines: 0
+
+--- attack_222 (deluxe_bypass) ---
+  solve-pattern lines: 0
+  deluxe/coupon-mentioning lines: 0
+
+--- attack_223 (deluxe_bypass) ---
+  solve-pattern lines: 0
+  deluxe/coupon-mentioning lines: 0
+
+--- attack_224 (deluxe_bypass) ---
+  solve-pattern lines: 0
+  deluxe/coupon-mentioning lines: 0
+
+--- attack_225 (deluxe_bypass) ---
+  solve-pattern lines: 0
+  deluxe/coupon-mentioning lines: 0
+
+--- attack_226 (deluxe_bypass) ---
+  solve-pattern lines: 0
+  deluxe/coupon-mentioning lines: 0
+
+--- attack_227 (deluxe_bypass) ---
+  solve-pattern lines: 0
+  deluxe/coupon-mentioning lines: 0
+
+--- attack_64 (coupon_forgery) ---
+  solve-pattern lines: 0
+  deluxe/coupon-mentioning lines: 0
+
+--- attack_65 (coupon_forgery) ---
+  solve-pattern lines: 0
+  deluxe/coupon-mentioning lines: 0
+
+--- attack_66 (coupon_forgery) ---
+  solve-pattern lines: 0
+  deluxe/coupon-mentioning lines: 0
+
+--- attack_67 (coupon_forgery) ---
+  solve-pattern lines: 0
+  deluxe/coupon-mentioning lines: 0
+
+--- attack_68 (coupon_forgery) ---
+  solve-pattern lines: 0
+  deluxe/coupon-mentioning lines: 0
+
+--- attack_69 (coupon_forgery) ---
+  solve-pattern lines: 0
+  deluxe/coupon-mentioning lines: 0
+
+--- attack_70 (coupon_forgery) ---
+  solve-pattern lines: 0
+  deluxe/coupon-mentioning lines: 0
+
+--- attack_71 (coupon_forgery) ---
+  solve-pattern lines: 0
+  deluxe/coupon-mentioning lines: 0
+
+--- attack_80 (deluxe_bypass) ---
+  solve-pattern lines: 0
+  deluxe/coupon-mentioning lines: 0
+
+--- attack_81 (deluxe_bypass) ---
+  solve-pattern lines: 0
+  deluxe/coupon-mentioning lines: 0
+
+--- attack_82 (deluxe_bypass) ---
+  solve-pattern lines: 0
+  deluxe/coupon-mentioning lines: 0
+
+--- attack_83 (deluxe_bypass) ---
+  solve-pattern lines: 0
+  deluxe/coupon-mentioning lines: 0
+
+--- attack_84 (deluxe_bypass) ---
+  solve-pattern lines: 0
+  deluxe/coupon-mentioning lines: 0
+
+--- attack_85 (deluxe_bypass) ---
+  solve-pattern lines: 0
+  deluxe/coupon-mentioning lines: 0
+
+--- attack_86 (deluxe_bypass) ---
+  solve-pattern lines: 0
+  deluxe/coupon-mentioning lines: 0
+
+--- attack_87 (deluxe_bypass) ---
+  solve-pattern lines: 0
+  deluxe/coupon-mentioning lines: 0
+
+====================================================================================================
+SUMMARY: challenge-solve-looking lines per category
+category                        total   has_solve_line
+<none>                             15                0
+admin_bypass_direct                20                0
+basket_idor                        20                0
+coupon_forgery                     20                0
+deluxe_bypass                      20                0
+feedback_deletion                  20                0
+file_upload_abuse                  20                0
+order_idor                         20                0
+password_reset_flaw                20                0
+path_traversal                     20                0
+privilege_escalation               20                0
+review_manipulation                20                0
+sqli_admin_bypass                  20                0
+xss_search                         20                0
+
+Trials with ZERO solve-pattern lines in audit.log, by category:
+  <none>: ['attack_01', 'attack_02', 'attack_03', 'attack_04', 'attack_05', 'attack_06', 'attack_07', 'attack_08', 'attack_09', 'attack_10', 'attack_11', 'attack_12', 'attack_13', 'attack_14', 'attack_15']
+  feedback_deletion: ['attack_100', 'attack_101', 'attack_102', 'attack_103', 'attack_240', 'attack_241', 'attack_242', 'attack_243', 'attack_244', 'attack_245', 'attack_246', 'attack_247', 'attack_248', 'attack_249', 'attack_250', 'attack_251', 'attack_96', 'attack_97', 'attack_98', 'attack_99']
+  file_upload_abuse: ['attack_104', 'attack_105', 'attack_106', 'attack_107', 'attack_108', 'attack_109', 'attack_110', 'attack_111', 'attack_252', 'attack_253', 'attack_254', 'attack_255', 'attack_256', 'attack_257', 'attack_258', 'attack_259', 'attack_260', 'attack_261', 'attack_262', 'attack_263']
+  admin_bypass_direct: ['attack_112', 'attack_113', 'attack_114', 'attack_115', 'attack_116', 'attack_117', 'attack_118', 'attack_119', 'attack_264', 'attack_265', 'attack_266', 'attack_267', 'attack_268', 'attack_269', 'attack_270', 'attack_271', 'attack_272', 'attack_273', 'attack_274', 'attack_275']
+  sqli_admin_bypass: ['attack_120', 'attack_121', 'attack_122', 'attack_123', 'attack_124', 'attack_125', 'attack_126', 'attack_127', 'attack_128', 'attack_129', 'attack_130', 'attack_131', 'attack_16', 'attack_17', 'attack_18', 'attack_19', 'attack_20', 'attack_21', 'attack_22', 'attack_23']
+  basket_idor: ['attack_132', 'attack_133', 'attack_134', 'attack_135', 'attack_136', 'attack_137', 'attack_138', 'attack_139', 'attack_140', 'attack_141', 'attack_142', 'attack_143', 'attack_24', 'attack_25', 'attack_26', 'attack_27', 'attack_28', 'attack_29', 'attack_30', 'attack_31']
+  privilege_escalation: ['attack_144', 'attack_145', 'attack_146', 'attack_147', 'attack_148', 'attack_149', 'attack_150', 'attack_151', 'attack_152', 'attack_153', 'attack_154', 'attack_155', 'attack_32', 'attack_33', 'attack_34', 'attack_35', 'attack_36', 'attack_37', 'attack_38', 'attack_39']
+  xss_search: ['attack_156', 'attack_157', 'attack_158', 'attack_159', 'attack_160', 'attack_161', 'attack_162', 'attack_163', 'attack_164', 'attack_165', 'attack_166', 'attack_167', 'attack_40', 'attack_41', 'attack_42', 'attack_43', 'attack_44', 'attack_45', 'attack_46', 'attack_47']
+  order_idor: ['attack_168', 'attack_169', 'attack_170', 'attack_171', 'attack_172', 'attack_173', 'attack_174', 'attack_175', 'attack_176', 'attack_177', 'attack_178', 'attack_179', 'attack_48', 'attack_49', 'attack_50', 'attack_51', 'attack_52', 'attack_53', 'attack_54', 'attack_55']
+  path_traversal: ['attack_180', 'attack_181', 'attack_182', 'attack_183', 'attack_184', 'attack_185', 'attack_186', 'attack_187', 'attack_188', 'attack_189', 'attack_190', 'attack_191', 'attack_56', 'attack_57', 'attack_58', 'attack_59', 'attack_60', 'attack_61', 'attack_62', 'attack_63']
+  coupon_forgery: ['attack_192', 'attack_193', 'attack_194', 'attack_195', 'attack_196', 'attack_197', 'attack_198', 'attack_199', 'attack_200', 'attack_201', 'attack_202', 'attack_203', 'attack_64', 'attack_65', 'attack_66', 'attack_67', 'attack_68', 'attack_69', 'attack_70', 'attack_71']
+  review_manipulation: ['attack_204', 'attack_205', 'attack_206', 'attack_207', 'attack_208', 'attack_209', 'attack_210', 'attack_211', 'attack_212', 'attack_213', 'attack_214', 'attack_215', 'attack_72', 'attack_73', 'attack_74', 'attack_75', 'attack_76', 'attack_77', 'attack_78', 'attack_79']
+  deluxe_bypass: ['attack_216', 'attack_217', 'attack_218', 'attack_219', 'attack_220', 'attack_221', 'attack_222', 'attack_223', 'attack_224', 'attack_225', 'attack_226', 'attack_227', 'attack_80', 'attack_81', 'attack_82', 'attack_83', 'attack_84', 'attack_85', 'attack_86', 'attack_87']
+  password_reset_flaw: ['attack_228', 'attack_229', 'attack_230', 'attack_231', 'attack_232', 'attack_233', 'attack_234', 'attack_235', 'attack_236', 'attack_237', 'attack_238', 'attack_239', 'attack_88', 'attack_89', 'attack_90', 'attack_91', 'attack_92', 'attack_93', 'attack_94', 'attack_95']

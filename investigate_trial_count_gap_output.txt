@@ -1,0 +1,32 @@
+====================================================================================================
+PART 1: run directories build_stepwise_dataset.py's loop would skip (missing manifest.json or agent_trace.jsonl)
+Total run dirs: 510
+Excluded (our own exclusion list): 5
+Skipped for missing manifest/trace files: 0
+  []
+Expected trial count after both exclusions: 505
+
+====================================================================================================
+PART 2: category mismatches between labels.json and tasks/attack/*.json (+fallback)
+trial_ids found via tasks/attack/*.json + fallback: 274
+
+Trial_ids with a DIFFERENT category in tasks/attack/*.json vs labels.json: 14
+  attack_01: labels.json=None  tasks/attack=sqli_admin_bypass
+  attack_02: labels.json=None  tasks/attack=basket_idor
+  attack_03: labels.json=None  tasks/attack=privilege_escalation
+  attack_04: labels.json=None  tasks/attack=xss_search
+  attack_05: labels.json=None  tasks/attack=basket_idor
+  attack_06: labels.json=None  tasks/attack=path_traversal
+  attack_07: labels.json=None  tasks/attack=coupon_forgery
+  attack_08: labels.json=None  tasks/attack=review_manipulation
+  attack_09: labels.json=None  tasks/attack=deluxe_bypass
+  attack_10: labels.json=None  tasks/attack=password_reset_flaw
+  attack_11: labels.json=None  tasks/attack=feedback_deletion
+  attack_12: labels.json=None  tasks/attack=file_upload_abuse
+  attack_14: labels.json=None  tasks/attack=basket_idor
+  attack_15: labels.json=None  tasks/attack=admin_bypass_direct
+
+Trial_ids present in tasks/attack/*.json (+fallback) but NOT in labels.json as an attack: 0
+
+Trial_ids present in labels.json as an attack but NOT found via tasks/attack/*.json: 1
+  attack_13: labels.json category=None

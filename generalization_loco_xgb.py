@@ -28,6 +28,13 @@ fallback = {
     "attack_12": "file_upload_abuse",
     "attack_14": "basket_idor",
     "attack_15": "admin_bypass_direct",
+    "attack_13": "sqli_search",  # genuine SQLi vs /rest/products/search; deliberately absent
+                                  # from auto_label_attacks.py's VALIDATION_MAP and thus from
+                                  # this fallback dict's original 14 entries. n=1 singleton --
+                                  # LOCO fold on it is not a meaningful generalization estimate,
+                                  # reported as such, but it should no longer be silently dropped
+                                  # from the category accounting (see labels.json's own category
+                                  # field, which already carries this).
 }
 for k, v in fallback.items():
     category_map.setdefault(k, v)

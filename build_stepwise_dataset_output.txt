@@ -1,0 +1,6 @@
+Excluding 5 trial_ids with no identifiable attack action: ['attack_221', 'attack_226', 'attack_227', 'attack_69', 'attack_86']
+Wrote 2931 rows from 502 trials to stepwise_dataset.csv
+y
+0    2018
+1     913
+Name: count, dtype: int64

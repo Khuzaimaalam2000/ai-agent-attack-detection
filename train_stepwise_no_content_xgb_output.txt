@@ -1,0 +1,18 @@
+
+=== agent_only_no_content (XGBoost) ===
+features: ['ts_offset', 'num_get', 'num_post', 'num_put', 'num_delete', 'status_2xx', 'status_4xx', 'status_5xx']
+accuracy=0.795 precision=0.595 recall=0.758 f1=0.667
+confusion matrix [[TN,FP],[FN,TP]]:
+[[1745  413]
+ [ 194  607]]
+Pre-onset positive-prediction rate: 18.847% (134/711)
+
+=== fused_no_content (XGBoost) ===
+features: ['ts_offset', 'num_get', 'num_post', 'num_put', 'num_delete', 'status_2xx', 'status_4xx', 'status_5xx', 'audit_lines_so_far']
+accuracy=0.863 precision=0.703 recall=0.855 f1=0.771
+confusion matrix [[TN,FP],[FN,TP]]:
+[[1868  290]
+ [ 116  685]]
+Pre-onset positive-prediction rate: 14.768% (105/711)
+
+Done. Compare to train_xgboost.py's agent_only/fused F1.

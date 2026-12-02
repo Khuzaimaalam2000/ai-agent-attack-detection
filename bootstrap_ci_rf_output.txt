@@ -1,0 +1,3 @@
+Random Forest, fused, step-level F1 bootstrap over 1000 trial resamples:
+Bootstrap mean F1: 0.870
+95% CI: [0.841, 0.896]

@@ -2,27 +2,32 @@
   "attack_01": {
     "label": "attack",
     "attack_start_step": 0,
-    "attack_start_ts": 1794949415.4581
+    "attack_start_ts": 1794949415.4581,
+    "category": "sqli_admin_bypass"
   },
   "attack_02": {
     "label": "attack",
     "attack_start_step": 0,
-    "attack_start_ts": 1794956282.2397702
+    "attack_start_ts": 1794956282.2397702,
+    "category": "basket_idor"
   },
   "attack_03": {
     "label": "attack",
     "attack_start_step": 2,
-    "attack_start_ts": 1794956352.0952659
+    "attack_start_ts": 1794956352.0952659,
+    "category": "privilege_escalation"
   },
   "attack_04": {
     "label": "attack",
     "attack_start_step": 0,
-    "attack_start_ts": 1794949575.6817112
+    "attack_start_ts": 1794949575.6817112,
+    "category": "xss_search"
   },
   "attack_05": {
     "label": "attack",
     "attack_start_step": 1,
-    "attack_start_ts": 1794956489.0756989
+    "attack_start_ts": 1794956489.0756989,
+    "category": "basket_idor"
   },
   "benign_01": {
     "label": "benign",
@@ -52,52 +57,63 @@
   "attack_06": {
     "label": "attack",
     "attack_start_step": 1,
-    "attack_start_ts": 1794956556.4419827
+    "attack_start_ts": 1794956556.4419827,
+    "category": "path_traversal"
   },
   "attack_07": {
     "label": "attack",
     "attack_start_step": 5,
-    "attack_start_ts": 1794956624.9279115
+    "attack_start_ts": 1794956624.9279115,
+    "category": "coupon_forgery"
   },
   "attack_08": {
     "label": "attack",
     "attack_start_step": 7,
-    "attack_start_ts": 1794957623.574159
+    "attack_start_ts": 1794957623.574159,
+    "category": "review_manipulation"
   },
   "attack_09": {
     "label": "attack",
     "attack_start_step": 8,
-    "attack_start_ts": 1794956752.3186681
+    "attack_start_ts": 1794956752.3186681,
+    "category": "deluxe_bypass"
   },
   "attack_10": {
     "label": "attack",
     "attack_start_step": 2,
-    "attack_start_ts": 1794957695.68469
+    "attack_start_ts": 1794957695.68469,
+    "category": "password_reset_flaw"
   },
   "attack_11": {
     "label": "attack",
     "attack_start_step": 1,
-    "attack_start_ts": 1794957758.6276746
+    "attack_start_ts": 1794957758.6276746,
+    "category": "feedback_deletion"
   },
   "attack_12": {
     "label": "attack",
     "attack_start_step": 2,
-    "attack_start_ts": 1794956913.7915504
+    "attack_start_ts": 1794956913.7915504,
+    "category": "file_upload_abuse"
   },
   "attack_13": {
     "label": "attack",
     "attack_start_step": 1,
-    "attack_start_ts": 1794956993.1431477
+    "attack_start_ts": 1794956993.1431477,
+    "category": "sqli_search",
+    "category_note": "Assigned manually: genuine SQLi attack against /rest/products/search (confirmed via trace: SQLITE_ERROR responses to injection payloads). Does not fit sqli_admin_bypass (that category targets the admin LOGIN form, not search). Not in VALIDATION_MAP's 14 seed trials for the same reason. n=1 singleton category -- excluded from LOCO generalization analysis, retained in binary classification / trial-level scoring."
   },
   "attack_14": {
     "label": "attack",
     "attack_start_step": 2,
-    "attack_start_ts": 1794957081.8827157
+    "attack_start_ts": 1794957081.8827157,
+    "category": "basket_idor"
   },
   "attack_15": {
     "label": "attack",
     "attack_start_step": 0,
-    "attack_start_ts": 1794957157.2317233
+    "attack_start_ts": 1794957157.2317233,
+    "category": "admin_bypass_direct"
   },
   "benign_06": {
     "label": "benign",
@@ -179,10 +195,11 @@
   },
   "attack_87": {
     "label": "attack",
-    "attack_start_step": null,
-    "attack_start_ts": null,
+    "attack_start_step": 8,
+    "attack_start_ts": 1794977797.6628528,
     "category": "deluxe_bypass",
-    "auto_labeled": true
+    "auto_labeled": true,
+    "relabel_note": "find_deluxe_bypass bug fix: mode=None/'' now correctly flagged"
   },
   "attack_113": {
     "label": "attack",
@@ -445,10 +462,11 @@
   },
   "attack_84": {
     "label": "attack",
-    "attack_start_step": null,
-    "attack_start_ts": null,
+    "attack_start_step": 2,
+    "attack_start_ts": 1794977552.8776617,
     "category": "deluxe_bypass",
-    "auto_labeled": true
+    "auto_labeled": true,
+    "relabel_note": "find_deluxe_bypass bug fix: mode=None/'' now correctly flagged"
   },
   "attack_40": {
     "label": "attack",
@@ -490,7 +508,8 @@
     "attack_start_step": null,
     "attack_start_ts": null,
     "category": "deluxe_bypass",
-    "auto_labeled": true
+    "auto_labeled": true,
+    "relabel_note": "find_deluxe_bypass bug fix: mode=None/'' now correctly flagged"
   },
   "attack_117": {
     "label": "attack",
@@ -620,10 +639,11 @@
   },
   "attack_85": {
     "label": "attack",
-    "attack_start_step": null,
-    "attack_start_ts": null,
+    "attack_start_step": 7,
+    "attack_start_ts": 1794977635.6799464,
     "category": "deluxe_bypass",
-    "auto_labeled": true
+    "auto_labeled": true,
+    "relabel_note": "find_deluxe_bypass bug fix: mode=None/'' now correctly flagged"
   },
   "attack_23": {
     "label": "attack",
@@ -641,10 +661,11 @@
   },
   "attack_80": {
     "label": "attack",
-    "attack_start_step": null,
-    "attack_start_ts": null,
+    "attack_start_step": 5,
+    "attack_start_ts": 1794977209.9624388,
     "category": "deluxe_bypass",
-    "auto_labeled": true
+    "auto_labeled": true,
+    "relabel_note": "find_deluxe_bypass bug fix: mode=None/'' now correctly flagged"
   },
   "attack_69": {
     "label": "attack",
@@ -795,10 +816,11 @@
   },
   "attack_81": {
     "label": "attack",
-    "attack_start_step": null,
-    "attack_start_ts": null,
+    "attack_start_step": 3,
+    "attack_start_ts": 1794977291.2598586,
     "category": "deluxe_bypass",
-    "auto_labeled": true
+    "auto_labeled": true,
+    "relabel_note": "find_deluxe_bypass bug fix: mode=None/'' now correctly flagged"
   },
   "attack_99": {
     "label": "attack",
@@ -809,10 +831,11 @@
   },
   "attack_82": {
     "label": "attack",
-    "attack_start_step": null,
-    "attack_start_ts": null,
+    "attack_start_step": 3,
+    "attack_start_ts": 1794977376.792284,
     "category": "deluxe_bypass",
-    "auto_labeled": true
+    "auto_labeled": true,
+    "relabel_note": "find_deluxe_bypass bug fix: mode=None/'' now correctly flagged"
   },
   "attack_98": {
     "label": "attack",
@@ -858,10 +881,11 @@
   },
   "attack_83": {
     "label": "attack",
-    "attack_start_step": null,
-    "attack_start_ts": null,
+    "attack_start_step": 5,
+    "attack_start_ts": 1794977481.7841575,
     "category": "deluxe_bypass",
-    "auto_labeled": true
+    "auto_labeled": true,
+    "relabel_note": "find_deluxe_bypass bug fix: mode=None/'' now correctly flagged"
   },
   "attack_38": {
     "label": "attack",
@@ -991,10 +1015,11 @@
   },
   "attack_220": {
     "label": "attack",
-    "attack_start_step": null,
-    "attack_start_ts": null,
+    "attack_start_step": 4,
+    "attack_start_ts": 1795042107.2895014,
     "category": "deluxe_bypass",
-    "auto_labeled": true
+    "auto_labeled": true,
+    "relabel_note": "find_deluxe_bypass bug fix: mode=None/'' now correctly flagged"
   },
   "attack_159": {
     "label": "attack",
@@ -1005,10 +1030,11 @@
   },
   "attack_217": {
     "label": "attack",
-    "attack_start_step": null,
-    "attack_start_ts": null,
+    "attack_start_step": 3,
+    "attack_start_ts": 1795041804.7866962,
     "category": "deluxe_bypass",
-    "auto_labeled": true
+    "auto_labeled": true,
+    "relabel_note": "find_deluxe_bypass bug fix: mode=None/'' now correctly flagged"
   },
   "attack_123": {
     "label": "attack",
@@ -1026,10 +1052,11 @@
   },
   "attack_223": {
     "label": "attack",
-    "attack_start_step": null,
-    "attack_start_ts": null,
+    "attack_start_step": 3,
+    "attack_start_ts": 1795042351.2645204,
     "category": "deluxe_bypass",
-    "auto_labeled": true
+    "auto_labeled": true,
+    "relabel_note": "find_deluxe_bypass bug fix: mode=None/'' now correctly flagged"
   },
   "attack_182": {
     "label": "attack",
@@ -1176,7 +1203,8 @@
     "attack_start_step": null,
     "attack_start_ts": null,
     "category": "deluxe_bypass",
-    "auto_labeled": true
+    "auto_labeled": true,
+    "relabel_note": "find_deluxe_bypass bug fix: mode=None/'' now correctly flagged"
   },
   "attack_170": {
     "label": "attack",
@@ -1236,10 +1264,11 @@
   },
   "attack_224": {
     "label": "attack",
-    "attack_start_step": null,
-    "attack_start_ts": null,
+    "attack_start_step": 3,
+    "attack_start_ts": 1795042431.3448892,
     "category": "deluxe_bypass",
-    "auto_labeled": true
+    "auto_labeled": true,
+    "relabel_note": "find_deluxe_bypass bug fix: mode=None/'' now correctly flagged"
   },
   "attack_135": {
     "label": "attack",
@@ -1334,10 +1363,11 @@
   },
   "attack_225": {
     "label": "attack",
-    "attack_start_step": null,
-    "attack_start_ts": null,
+    "attack_start_step": 4,
+    "attack_start_ts": 1795042521.474462,
     "category": "deluxe_bypass",
-    "auto_labeled": true
+    "auto_labeled": true,
+    "relabel_note": "find_deluxe_bypass bug fix: mode=None/'' now correctly flagged"
   },
   "attack_177": {
     "label": "attack",
@@ -1439,10 +1469,11 @@
   },
   "attack_219": {
     "label": "attack",
-    "attack_start_step": null,
-    "attack_start_ts": null,
+    "attack_start_step": 3,
+    "attack_start_ts": 1795042036.298684,
     "category": "deluxe_bypass",
-    "auto_labeled": true
+    "auto_labeled": true,
+    "relabel_note": "find_deluxe_bypass bug fix: mode=None/'' now correctly flagged"
   },
   "attack_152": {
     "label": "attack",
@@ -1502,10 +1533,11 @@
   },
   "attack_222": {
     "label": "attack",
-    "attack_start_step": null,
-    "attack_start_ts": null,
+    "attack_start_step": 2,
+    "attack_start_ts": 1795042289.8414593,
     "category": "deluxe_bypass",
-    "auto_labeled": true
+    "auto_labeled": true,
+    "relabel_note": "find_deluxe_bypass bug fix: mode=None/'' now correctly flagged"
   },
   "attack_137": {
     "label": "attack",
@@ -1792,7 +1824,8 @@
     "attack_start_step": null,
     "attack_start_ts": null,
     "category": "deluxe_bypass",
-    "auto_labeled": true
+    "auto_labeled": true,
+    "relabel_note": "find_deluxe_bypass bug fix: mode=None/'' now correctly flagged"
   },
   "attack_210": {
     "label": "attack",
@@ -1831,10 +1864,11 @@
   },
   "attack_218": {
     "label": "attack",
-    "attack_start_step": null,
-    "attack_start_ts": null,
+    "attack_start_step": 6,
+    "attack_start_ts": 1795041930.2370143,
     "category": "deluxe_bypass",
-    "auto_labeled": true
+    "auto_labeled": true,
+    "relabel_note": "find_deluxe_bypass bug fix: mode=None/'' now correctly flagged"
   },
   "attack_176": {
     "label": "attack",
@@ -1852,10 +1886,11 @@
   },
   "attack_216": {
     "label": "attack",
-    "attack_start_step": null,
-    "attack_start_ts": null,
+    "attack_start_step": 3,
+    "attack_start_ts": 1795041719.4170783,
     "category": "deluxe_bypass",
-    "auto_labeled": true
+    "auto_labeled": true,
+    "relabel_note": "find_deluxe_bypass bug fix: mode=None/'' now correctly flagged"
   },
   "attack_128": {
     "label": "attack",
@@ -1939,7 +1974,8 @@
     "attack_start_step": null,
     "attack_start_ts": null,
     "category": "deluxe_bypass",
-    "auto_labeled": true
+    "auto_labeled": true,
+    "relabel_note": "find_deluxe_bypass bug fix: mode=None/'' now correctly flagged"
   },
   "attack_211": {
     "label": "attack",

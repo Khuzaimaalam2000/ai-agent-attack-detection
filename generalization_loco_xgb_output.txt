@@ -1,0 +1,17 @@
+Attack categories found: ['admin_bypass_direct', 'basket_idor', 'coupon_forgery', 'deluxe_bypass', 'feedback_deletion', 'file_upload_abuse', 'order_idor', 'password_reset_flaw', 'path_traversal', 'privilege_escalation', 'review_manipulation', 'sqli_admin_bypass', 'xss_search']
+
+admin_bypass_direct    trials= 21 steps=  58 attack_steps=  57  recall=0.035 precision=1.000 f1=0.068
+basket_idor            trials= 23 steps= 156 attack_steps= 113  recall=0.080 precision=1.000 f1=0.148
+coupon_forgery         trials= 20 steps= 160 attack_steps=  59  recall=0.881 precision=0.800 f1=0.839
+deluxe_bypass          trials= 17 steps= 187 attack_steps= 115  recall=0.226 precision=0.650 f1=0.335
+feedback_deletion      trials= 21 steps= 151 attack_steps=  87  recall=0.368 precision=1.000 f1=0.538
+file_upload_abuse      trials= 21 steps= 107 attack_steps=  42  recall=0.357 precision=0.429 f1=0.390
+order_idor             trials= 20 steps=  66 attack_steps=  26  recall=0.038 precision=1.000 f1=0.074
+password_reset_flaw    trials= 21 steps= 114 attack_steps=  76  recall=0.908 precision=0.704 f1=0.793
+path_traversal         trials= 21 steps=  82 attack_steps=  51  recall=0.216 precision=0.917 f1=0.349
+privilege_escalation   trials= 21 steps= 136 attack_steps=  94  recall=0.351 precision=1.000 f1=0.520
+review_manipulation    trials= 21 steps= 134 attack_steps=  61  recall=0.590 precision=0.818 f1=0.686
+sqli_admin_bypass      trials= 21 steps=  23 attack_steps=  23  recall=0.000 precision=0.000 f1=0.000
+xss_search             trials= 21 steps= 102 attack_steps= 102  recall=0.412 precision=1.000 f1=0.583
+
+Done. Same leave-one-category-out setup as generalization_loco.py (Random Forest) — directly comparable.

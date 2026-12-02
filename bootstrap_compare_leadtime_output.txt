@@ -1,0 +1,3 @@
+Point estimate -- detected rate: RF=99.259%, XGBoost=99.259%, diff=+0.000%
+Bootstrap (2000 resamples) 95% CI on (XGBoost - RF) detection-rate difference: [-1.111%, +1.111%]
+If this interval contains 0, 'XGBoost wins lead time' is not statistically supported by this sample size.

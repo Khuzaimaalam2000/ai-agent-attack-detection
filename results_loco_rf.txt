@@ -1,0 +1,17 @@
+Attack categories found: ['admin_bypass_direct', 'basket_idor', 'coupon_forgery', 'deluxe_bypass', 'feedback_deletion', 'file_upload_abuse', 'order_idor', 'password_reset_flaw', 'path_traversal', 'privilege_escalation', 'review_manipulation', 'sqli_admin_bypass', 'xss_search']
+
+admin_bypass_direct    trials= 21 steps=  58 attack_steps=  57  recall=0.018 precision=1.000 f1=0.034
+basket_idor            trials= 23 steps= 156 attack_steps= 113  recall=0.035 precision=1.000 f1=0.068
+coupon_forgery         trials= 21 steps= 169 attack_steps=  59  recall=0.237 precision=0.667 f1=0.350
+deluxe_bypass          trials= 21 steps= 206 attack_steps=   3  recall=0.667 precision=0.050 f1=0.093
+feedback_deletion      trials= 21 steps= 151 attack_steps=  87  recall=0.241 precision=1.000 f1=0.389
+file_upload_abuse      trials= 21 steps= 107 attack_steps=  42  recall=0.071 precision=0.429 f1=0.122
+order_idor             trials= 20 steps=  66 attack_steps=  26  recall=0.000 precision=0.000 f1=0.000
+password_reset_flaw    trials= 21 steps= 114 attack_steps=  76  recall=0.816 precision=0.838 f1=0.827
+path_traversal         trials= 21 steps=  82 attack_steps=  51  recall=0.137 precision=0.875 f1=0.237
+privilege_escalation   trials= 21 steps= 136 attack_steps=  94  recall=0.085 precision=1.000 f1=0.157
+review_manipulation    trials= 21 steps= 134 attack_steps=  61  recall=0.328 precision=0.714 f1=0.449
+sqli_admin_bypass      trials= 21 steps=  23 attack_steps=  23  recall=0.000 precision=0.000 f1=0.000
+xss_search             trials= 21 steps= 102 attack_steps= 102  recall=0.108 precision=1.000 f1=0.195
+
+Done. 'recall' is the key generalization metric: detection rate on an attack category the model never saw during training.

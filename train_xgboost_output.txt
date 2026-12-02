@@ -1,0 +1,23 @@
+
+=== agent_only (XGBoost) ===
+features: ['ts_offset', 'num_get', 'num_post', 'num_put', 'num_delete', 'status_2xx', 'status_4xx', 'status_5xx', 'path_len', 'body_len', 'special_char_count', 'digit_count', 'path_entropy']
+accuracy=0.904 precision=0.824 recall=0.882 f1=0.852
+confusion matrix [[TN,FP],[FN,TP]]:
+[[1846  172]
+ [ 108  805]]
+
+=== system_only (XGBoost) ===
+features: ['audit_lines_so_far']
+accuracy=0.761 precision=0.590 recall=0.765 f1=0.666
+confusion matrix [[TN,FP],[FN,TP]]:
+[[1532  486]
+ [ 215  698]]
+
+=== fused (XGBoost) ===
+features: ['ts_offset', 'num_get', 'num_post', 'num_put', 'num_delete', 'status_2xx', 'status_4xx', 'status_5xx', 'path_len', 'body_len', 'special_char_count', 'digit_count', 'path_entropy', 'audit_lines_so_far']
+accuracy=0.908 precision=0.829 recall=0.886 f1=0.857
+confusion matrix [[TN,FP],[FN,TP]]:
+[[1851  167]
+ [ 104  809]]
+
+Done. Same grouped CV as train_stepwise.py (Random Forest) — directly comparable.

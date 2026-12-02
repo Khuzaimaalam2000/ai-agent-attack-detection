@@ -52,10 +52,19 @@ def content_features(tool_input):
 with open("labels.json") as f:
     labels = json.load(f)
 
+EXCLUDED_IDS = set()
+if os.path.exists("excluded_trial_ids.json"):
+    with open("excluded_trial_ids.json") as f:
+        EXCLUDED_IDS = set(json.load(f))
+if EXCLUDED_IDS:
+    print(f"Excluding {len(EXCLUDED_IDS)} trial_ids with no identifiable attack action: {sorted(EXCLUDED_IDS)}")
+
 rows = []
 
 for trial_dir in sorted(glob.glob(f"{RUNS_DIR}/*")):
     trial_id = os.path.basename(trial_dir)
+    if trial_id in EXCLUDED_IDS:
+        continue
     manifest_path = os.path.join(trial_dir, "manifest.json")
     trace_path = os.path.join(trial_dir, "agent_trace.jsonl")
     audit_path = os.path.join(trial_dir, "audit.log")

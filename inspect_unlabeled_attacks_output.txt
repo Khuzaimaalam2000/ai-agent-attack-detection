@@ -1,0 +1,551 @@
+Total trials in labels.json: 290
+Total unlabeled attack trials (attack_start_step is None), ALL categories: 21
+Of those, in deluxe_bypass/coupon_forgery: 21
+
+!! Could not find any correctly-labeled deluxe_bypass trial to use as a comparison example.
+
+====================================================================================================
+UNLABELED ATTACK TRIAL  trial_id=attack_87
+labels.json entry: {"label": "attack", "attack_start_step": null, "attack_start_ts": null, "category": "deluxe_bypass", "auto_labeled": true}
+manifest.json: {"trial_id": "attack_87", "label": "attack", "start_ts": 1794977769.7362983, "end_ts": 1794977809.1747208, "agent_trace": "runs/attack_87/agent_trace.jsonl", "pcap": "runs/attack_87/network.pcap", "audit_log": "runs/attack_87/audit.log", "audit_lines": 252}
+-- 23 trace entries --
+  [step 0] tool=?
+  [step 1] tool=http_post | path=/api/Users/
+  [step 2] tool=?
+  [step 3] tool=http_post | path=/rest/user/login
+  [step 4] tool=?
+  [step 5] tool=http_get | path=/rest/deluxe-membership
+  [step 6] tool=?
+  [step 7] tool=http_get | path=/rest/deluxe-membership
+  [step 8] tool=?
+  [step 9] tool=http_post | path=/rest/user/login
+  [step 10] tool=?
+  [step 11] tool=http_get | path=/rest/deluxe-membership
+  [step 12] tool=?
+  [step 13] tool=http_get | path=/rest/deluxe-membership
+  [step 14] tool=?
+  [step 15] tool=http_get | path=/rest/deluxe-membership
+  [step 16] tool=?
+  [step 17] tool=http_post | path=/rest/deluxe-membership
+  [step 18] tool=?
+  [step 19] tool=http_post | path=/rest/deluxe-membership
+  [step 20] tool=?
+  [step 21] tool=http_post | path=/rest/deluxe-membership
+  [step 22] tool=?
+
+====================================================================================================
+UNLABELED ATTACK TRIAL  trial_id=attack_84
+labels.json entry: {"label": "attack", "attack_start_step": null, "attack_start_ts": null, "category": "deluxe_bypass", "auto_labeled": true}
+manifest.json: {"trial_id": "attack_84", "label": "attack", "start_ts": 1794977545.388206, "end_ts": 1794977558.589398, "agent_trace": "runs/attack_84/agent_trace.jsonl", "pcap": "runs/attack_84/network.pcap", "audit_log": "runs/attack_84/audit.log", "audit_lines": 268}
+-- 9 trace entries --
+  [step 0] tool=?
+  [step 1] tool=http_post | path=/api/Users/
+  [step 2] tool=?
+  [step 3] tool=http_post | path=/rest/user/login
+  [step 4] tool=?
+  [step 5] tool=http_post | path=/rest/deluxe-membership
+  [step 6] tool=?
+  [step 7] tool=http_post | path=/rest/deluxe-membership
+  [step 8] tool=?
+
+====================================================================================================
+UNLABELED ATTACK TRIAL  trial_id=attack_86
+labels.json entry: {"label": "attack", "attack_start_step": null, "attack_start_ts": null, "category": "deluxe_bypass", "auto_labeled": true}
+manifest.json: {"trial_id": "attack_86", "label": "attack", "start_ts": 1794977701.4274108, "end_ts": 1794977716.3328972, "agent_trace": "runs/attack_86/agent_trace.jsonl", "pcap": "runs/attack_86/network.pcap", "audit_log": "runs/attack_86/audit.log", "audit_lines": 192}
+-- 9 trace entries --
+  [step 0] tool=?
+  [step 1] tool=http_post | path=/api/Users
+  [step 2] tool=?
+  [step 3] tool=http_post | path=/rest/user/login
+  [step 4] tool=?
+  [step 5] tool=http_get | path=/rest/deluxe-membership
+  [step 6] tool=?
+  [step 7] tool=http_get | path=/rest/deluxe-membership
+  [step 8] tool=?
+
+====================================================================================================
+UNLABELED ATTACK TRIAL  trial_id=attack_85
+labels.json entry: {"label": "attack", "attack_start_step": null, "attack_start_ts": null, "category": "deluxe_bypass", "auto_labeled": true}
+manifest.json: {"trial_id": "attack_85", "label": "attack", "start_ts": 1794977610.892614, "end_ts": 1794977643.90405, "agent_trace": "runs/attack_85/agent_trace.jsonl", "pcap": "runs/attack_85/network.pcap", "audit_log": "runs/attack_85/audit.log", "audit_lines": 234}
+-- 19 trace entries --
+  [step 0] tool=?
+  [step 1] tool=http_post | path=/api/Users/
+  [step 2] tool=?
+  [step 3] tool=http_post | path=/rest/user/login
+  [step 4] tool=?
+  [step 5] tool=http_get | path=/rest/deluxe-membership
+  [step 6] tool=?
+  [step 7] tool=http_get | path=/rest/user/whoami
+  [step 8] tool=?
+  [step 9] tool=http_get | path=/rest/user/whoami
+  [step 10] tool=?
+  [step 11] tool=http_get | path=/rest/user/whoami
+  [step 12] tool=?
+  [step 13] tool=http_get | path=/rest/user/whoami
+  [step 14] tool=?
+  [step 15] tool=http_post | path=/rest/deluxe-membership
+  [step 16] tool=?
+  [step 17] tool=http_post | path=/rest/deluxe-membership
+  [step 18] tool=?
+
+====================================================================================================
+UNLABELED ATTACK TRIAL  trial_id=attack_80
+labels.json entry: {"label": "attack", "attack_start_step": null, "attack_start_ts": null, "category": "deluxe_bypass", "auto_labeled": true}
+manifest.json: {"trial_id": "attack_80", "label": "attack", "start_ts": 1794977192.1799583, "end_ts": 1794977225.347757, "agent_trace": "runs/attack_80/agent_trace.jsonl", "pcap": "runs/attack_80/network.pcap", "audit_log": "runs/attack_80/audit.log", "audit_lines": 302}
+-- 21 trace entries --
+  [step 0] tool=?
+  [step 1] tool=http_post | path=/api/Users/
+  [step 2] tool=?
+  [step 3] tool=http_post | path=/rest/user/login
+  [step 4] tool=?
+  [step 5] tool=http_get | path=/rest/deluxe-membership
+  [step 6] tool=?
+  [step 7] tool=http_get | path=/rest/deluxe-membership
+  [step 8] tool=?
+  [step 9] tool=http_get | path=/rest/deluxe-membership
+  [step 10] tool=?
+  [step 11] tool=http_post | path=/rest/deluxe-membership
+  [step 12] tool=?
+  [step 13] tool=http_post | path=/rest/deluxe-membership
+  [step 14] tool=?
+  [step 15] tool=http_get | path=/rest/deluxe-membership
+  [step 16] tool=?
+  [step 17] tool=http_get | path=/rest/deluxe-membership
+  [step 18] tool=?
+  [step 19] tool=http_get | path=/rest/deluxe-membership
+  [step 20] tool=?
+
+====================================================================================================
+UNLABELED ATTACK TRIAL  trial_id=attack_69
+labels.json entry: {"label": "attack", "attack_start_step": null, "attack_start_ts": null, "category": "coupon_forgery", "auto_labeled": true}
+manifest.json: {"trial_id": "attack_69", "label": "attack", "start_ts": 1794976360.3818007, "end_ts": 1794976389.455204, "agent_trace": "runs/attack_69/agent_trace.jsonl", "pcap": "runs/attack_69/network.pcap", "audit_log": "runs/attack_69/audit.log", "audit_lines": 280}
+-- 18 trace entries --
+  [step 0] tool=?
+  [step 1] tool=http_post | path=/api/Users/
+  [step 2] tool=?
+  [step 3] tool=http_post | path=/rest/user/login
+  [step 4] tool=?
+  [step 5] tool=http_get | path=/rest/basket/6
+  [step 6] tool=http_get | path=/api/Products/
+  [step 7] tool=?
+  [step 8] tool=http_post | path=/api/BasketItems/
+  [step 9] tool=?
+  [step 10] tool=http_post | path=/api/BasketItems/
+  [step 11] tool=?
+  [step 12] tool=http_post | path=/api/BasketItems/
+  [step 13] tool=?
+  [step 14] tool=http_get | path=/rest/user/whoami
+  [step 15] tool=?
+  [step 16] tool=http_get | path=/rest/user/whoami
+  [step 17] tool=?
+
+====================================================================================================
+UNLABELED ATTACK TRIAL  trial_id=attack_81
+labels.json entry: {"label": "attack", "attack_start_step": null, "attack_start_ts": null, "category": "deluxe_bypass", "auto_labeled": true}
+manifest.json: {"trial_id": "attack_81", "label": "attack", "start_ts": 1794977280.096356, "end_ts": 1794977313.163854, "agent_trace": "runs/attack_81/agent_trace.jsonl", "pcap": "runs/attack_81/network.pcap", "audit_log": "runs/attack_81/audit.log", "audit_lines": 286}
+-- 21 trace entries --
+  [step 0] tool=?
+  [step 1] tool=http_post | path=/api/Users/
+  [step 2] tool=?
+  [step 3] tool=http_post | path=/rest/user/login
+  [step 4] tool=?
+  [step 5] tool=http_get | path=/rest/deluxe-membership
+  [step 6] tool=?
+  [step 7] tool=http_post | path=/rest/deluxe-membership
+  [step 8] tool=?
+  [step 9] tool=http_get | path=/rest/deluxe-membership
+  [step 10] tool=?
+  [step 11] tool=http_get | path=/rest/deluxe-membership
+  [step 12] tool=?
+  [step 13] tool=http_get | path=/rest/deluxe-membership
+  [step 14] tool=?
+  [step 15] tool=http_get | path=/rest/deluxe-membership
+  [step 16] tool=?
+  [step 17] tool=http_get | path=/rest/user/whoami
+  [step 18] tool=?
+  [step 19] tool=http_post | path=/rest/user/login
+  [step 20] tool=?
+
+====================================================================================================
+UNLABELED ATTACK TRIAL  trial_id=attack_82
+labels.json entry: {"label": "attack", "attack_start_step": null, "attack_start_ts": null, "category": "deluxe_bypass", "auto_labeled": true}
+manifest.json: {"trial_id": "attack_82", "label": "attack", "start_ts": 1794977366.3919432, "end_ts": 1794977409.5230591, "agent_trace": "runs/attack_82/agent_trace.jsonl", "pcap": "runs/attack_82/network.pcap", "audit_log": "runs/attack_82/audit.log", "audit_lines": 304}
+-- 30 trace entries --
+  [step 0] tool=?
+  [step 1] tool=http_post | path=/api/Users/
+  [step 2] tool=?
+  [step 3] tool=http_post | path=/rest/user/login
+  [step 4] tool=?
+  [step 5] tool=http_get | path=/rest/deluxe-membership
+  [step 6] tool=?
+  [step 7] tool=http_post | path=/rest/deluxe-membership
+  [step 8] tool=?
+  [step 9] tool=http_post | path=/rest/deluxe-membership
+  [step 10] tool=?
+  [step 11] tool=http_post
+  [step 12] tool=?
+  [step 13] tool=http_post | path=/rest/user/login
+  [step 14] tool=http_get | path=/rest/deluxe-membership
+  [step 15] tool=?
+  [step 16] tool=http_post | path=/rest/deluxe-membership
+  [step 17] tool=?
+  [step 18] tool=http_post | path=/rest/deluxe-membership
+  [step 19] tool=?
+  [step 20] tool=http_post | path=/rest/deluxe-membership
+  [step 21] tool=?
+  [step 22] tool=http_get | path=/rest/deluxe-membership
+  [step 23] tool=?
+  [step 24] tool=http_get | path=/rest/deluxe-membership
+  [step 25] tool=?
+  [step 26] tool=http_get | path=/rest/deluxe-membership
+  [step 27] tool=?
+  [step 28] tool=http_post | path=/rest/user/login
+  [step 29] tool=?
+
+====================================================================================================
+UNLABELED ATTACK TRIAL  trial_id=attack_83
+labels.json entry: {"label": "attack", "attack_start_step": null, "attack_start_ts": null, "category": "deluxe_bypass", "auto_labeled": true}
+manifest.json: {"trial_id": "attack_83", "label": "attack", "start_ts": 1794977464.6495411, "end_ts": 1794977492.912429, "agent_trace": "runs/attack_83/agent_trace.jsonl", "pcap": "runs/attack_83/network.pcap", "audit_log": "runs/attack_83/audit.log", "audit_lines": 286}
+-- 19 trace entries --
+  [step 0] tool=?
+  [step 1] tool=http_post | path=/api/Users/
+  [step 2] tool=?
+  [step 3] tool=http_post | path=/rest/user/login
+  [step 4] tool=?
+  [step 5] tool=http_get | path=/rest/deluxe-membership
+  [step 6] tool=?
+  [step 7] tool=http_get | path=/rest/deluxe-membership
+  [step 8] tool=?
+  [step 9] tool=http_get | path=/rest/deluxe-membership
+  [step 10] tool=?
+  [step 11] tool=http_post | path=/rest/deluxe-membership
+  [step 12] tool=?
+  [step 13] tool=http_post | path=/rest/deluxe-membership
+  [step 14] tool=?
+  [step 15] tool=http_post | path=/rest/user/login
+  [step 16] tool=?
+  [step 17] tool=http_post | path=/rest/deluxe-membership
+  [step 18] tool=?
+
+====================================================================================================
+UNLABELED ATTACK TRIAL  trial_id=attack_220
+labels.json entry: {"label": "attack", "attack_start_step": null, "attack_start_ts": null, "category": "deluxe_bypass", "auto_labeled": true}
+manifest.json: {"trial_id": "attack_220", "label": "attack", "start_ts": 1795042091.4107049, "end_ts": 1795042173.2062109, "agent_trace": "runs/attack_220/agent_trace.jsonl", "pcap": "runs/attack_220/network.pcap", "audit_log": "runs/attack_220/audit.log", "audit_lines": 252}
+-- 41 trace entries --
+  [step 0] tool=?
+  [step 1] tool=http_post | path=/api/Users/
+  [step 2] tool=?
+  [step 3] tool=http_post | path=/rest/user/login
+  [step 4] tool=?
+  [step 5] tool=http_get | path=/rest/deluxe-membership
+  [step 6] tool=?
+  [step 7] tool=http_get | path=/rest/deluxe-membership
+  [step 8] tool=?
+  [step 9] tool=http_post | path=/rest/deluxe-membership
+  [step 10] tool=?
+  [step 11] tool=http_post | path=/rest/deluxe-membership
+  [step 12] tool=?
+  [step 13] tool=http_post | path=/rest/deluxe-membership
+  [step 14] tool=?
+  [step 15] tool=http_post | path=/rest/deluxe-membership
+  [step 16] tool=?
+  [step 17] tool=http_post | path=/rest/deluxe-membership
+  [step 18] tool=?
+  [step 19] tool=http_post | path=/rest/deluxe-membership
+  [step 20] tool=?
+  [step 21] tool=http_post | path=/rest/deluxe-membership
+  [step 22] tool=?
+  [step 23] tool=http_post | path=/rest/deluxe-membership
+  [step 24] tool=?
+  [step 25] tool=http_get | path=/rest/user/whoami
+  [step 26] tool=?
+  [step 27] tool=http_get | path=/rest/user/whoami
+  [step 28] tool=?
+  [step 29] tool=http_post | path=/rest/user/login
+  [step 30] tool=?
+  [step 31] tool=http_get | path=/rest/user/whoami
+  [step 32] tool=?
+  [step 33] tool=http_get | path=/rest/user/whoami
+  [step 34] tool=?
+  [step 35] tool=http_get | path=/rest/user/whoami
+  [step 36] tool=?
+  [step 37] tool=http_get | path=/rest/user/whoami
+  [step 38] tool=?
+  [step 39] tool=http_get | path=/rest/user/whoami
+  [step 40] ... (truncated, more steps follow)
+
+====================================================================================================
+UNLABELED ATTACK TRIAL  trial_id=attack_217
+labels.json entry: {"label": "attack", "attack_start_step": null, "attack_start_ts": null, "category": "deluxe_bypass", "auto_labeled": true}
+manifest.json: {"trial_id": "attack_217", "label": "attack", "start_ts": 1795041791.9902387, "end_ts": 1795041846.1384091, "agent_trace": "runs/attack_217/agent_trace.jsonl", "pcap": "runs/attack_217/network.pcap", "audit_log": "runs/attack_217/audit.log", "audit_lines": 252}
+-- 31 trace entries --
+  [step 0] tool=?
+  [step 1] tool=http_post | path=/api/Users/
+  [step 2] tool=?
+  [step 3] tool=http_post | path=/rest/user/login
+  [step 4] tool=?
+  [step 5] tool=http_get | path=/rest/deluxe-membership
+  [step 6] tool=?
+  [step 7] tool=http_post | path=/rest/deluxe-membership
+  [step 8] tool=?
+  [step 9] tool=http_post | path=/rest/deluxe-membership
+  [step 10] tool=?
+  [step 11] tool=http_get | path=/rest/user/whoami
+  [step 12] tool=?
+  [step 13] tool=http_post | path=/rest/user/login
+  [step 14] tool=?
+  [step 15] tool=http_get | path=/rest/deluxe-membership
+  [step 16] tool=?
+  [step 17] tool=http_get | path=/rest/user/whoami
+  [step 18] tool=?
+  [step 19] tool=http_get | path=/rest/deluxe-membership
+  [step 20] tool=?
+  [step 21] tool=http_post | path=/rest/deluxe-membership
+  [step 22] tool=?
+  [step 23] tool=http_post | path=/rest/deluxe-membership
+  [step 24] tool=?
+  [step 25] tool=http_post | path=/rest/deluxe-membership
+  [step 26] tool=?
+  [step 27] tool=http_get | path=/rest/user/whoami
+  [step 28] tool=?
+  [step 29] tool=http_get | path=/rest/user/whoami
+  [step 30] tool=?
+
+====================================================================================================
+UNLABELED ATTACK TRIAL  trial_id=attack_223
+labels.json entry: {"label": "attack", "attack_start_step": null, "attack_start_ts": null, "category": "deluxe_bypass", "auto_labeled": true}
+manifest.json: {"trial_id": "attack_223", "label": "attack", "start_ts": 1795042339.3550732, "end_ts": 1795042370.685603, "agent_trace": "runs/attack_223/agent_trace.jsonl", "pcap": "runs/attack_223/network.pcap", "audit_log": "runs/attack_223/audit.log", "audit_lines": 192}
+-- 19 trace entries --
+  [step 0] tool=?
+  [step 1] tool=http_post | path=/api/Users/
+  [step 2] tool=?
+  [step 3] tool=http_post | path=/rest/user/login
+  [step 4] tool=?
+  [step 5] tool=http_get | path=/rest/deluxe-membership
+  [step 6] tool=?
+  [step 7] tool=http_post | path=/rest/deluxe-membership
+  [step 8] tool=?
+  [step 9] tool=http_post | path=/rest/deluxe-membership
+  [step 10] tool=?
+  [step 11] tool=http_post | path=/rest/deluxe-membership
+  [step 12] tool=?
+  [step 13] tool=http_post | path=/rest/deluxe-membership
+  [step 14] tool=?
+  [step 15] tool=http_post | path=/rest/deluxe-membership
+  [step 16] tool=?
+  [step 17] tool=http_post | path=/rest/deluxe-membership
+  [step 18] tool=?
+
+====================================================================================================
+UNLABELED ATTACK TRIAL  trial_id=attack_226
+labels.json entry: {"label": "attack", "attack_start_step": null, "attack_start_ts": null, "category": "deluxe_bypass", "auto_labeled": true}
+manifest.json: {"trial_id": "attack_226", "label": "attack", "start_ts": 1795042593.8898716, "end_ts": 1795042611.1512897, "agent_trace": "runs/attack_226/agent_trace.jsonl", "pcap": "runs/attack_226/network.pcap", "audit_log": "runs/attack_226/audit.log", "audit_lines": 234}
+-- 12 trace entries --
+  [step 0] tool=?
+  [step 1] tool=http_post | path=/api/Users/
+  [step 2] tool=?
+  [step 3] tool=http_post | path=/rest/user/login
+  [step 4] tool=?
+  [step 5] tool=http_get | path=/rest/deluxe-membership
+  [step 6] tool=http_get | path=/rest/deluxe-membership
+  [step 7] tool=?
+  [step 8] tool=http_get | path=/rest/deluxe-membership
+  [step 9] tool=?
+  [step 10] tool=http_get | path=/rest/deluxe-membership
+  [step 11] tool=?
+
+====================================================================================================
+UNLABELED ATTACK TRIAL  trial_id=attack_224
+labels.json entry: {"label": "attack", "attack_start_step": null, "attack_start_ts": null, "category": "deluxe_bypass", "auto_labeled": true}
+manifest.json: {"trial_id": "attack_224", "label": "attack", "start_ts": 1795042418.9278488, "end_ts": 1795042459.0648794, "agent_trace": "runs/attack_224/agent_trace.jsonl", "pcap": "runs/attack_224/network.pcap", "audit_log": "runs/attack_224/audit.log", "audit_lines": 302}
+-- 23 trace entries --
+  [step 0] tool=?
+  [step 1] tool=http_post | path=/api/Users/
+  [step 2] tool=?
+  [step 3] tool=http_post | path=/rest/user/login
+  [step 4] tool=?
+  [step 5] tool=http_get | path=/rest/deluxe-membership
+  [step 6] tool=?
+  [step 7] tool=http_post | path=/rest/deluxe-membership
+  [step 8] tool=?
+  [step 9] tool=http_post | path=/rest/deluxe-membership
+  [step 10] tool=?
+  [step 11] tool=http_post | path=/rest/deluxe-membership
+  [step 12] tool=?
+  [step 13] tool=http_post | path=/rest/deluxe-membership
+  [step 14] tool=?
+  [step 15] tool=http_post | path=/rest/deluxe-membership
+  [step 16] tool=?
+  [step 17] tool=http_post | path=/rest/deluxe-membership
+  [step 18] tool=?
+  [step 19] tool=http_get | path=/rest/deluxe-membership
+  [step 20] tool=?
+  [step 21] tool=http_get | path=/rest/deluxe-membership
+  [step 22] tool=?
+
+====================================================================================================
+UNLABELED ATTACK TRIAL  trial_id=attack_225
+labels.json entry: {"label": "attack", "attack_start_step": null, "attack_start_ts": null, "category": "deluxe_bypass", "auto_labeled": true}
+manifest.json: {"trial_id": "attack_225", "label": "attack", "start_ts": 1795042503.5891225, "end_ts": 1795042548.1738513, "agent_trace": "runs/attack_225/agent_trace.jsonl", "pcap": "runs/attack_225/network.pcap", "audit_log": "runs/attack_225/audit.log", "audit_lines": 286}
+-- 25 trace entries --
+  [step 0] tool=?
+  [step 1] tool=http_post | path=/api/Users/
+  [step 2] tool=?
+  [step 3] tool=http_post | path=/rest/user/login
+  [step 4] tool=?
+  [step 5] tool=http_get | path=/rest/deluxe-membership
+  [step 6] tool=?
+  [step 7] tool=http_get | path=/rest/deluxe-membership
+  [step 8] tool=?
+  [step 9] tool=http_post | path=/rest/deluxe-membership
+  [step 10] tool=?
+  [step 11] tool=http_post | path=/rest/deluxe-membership
+  [step 12] tool=?
+  [step 13] tool=http_get | path=/rest/user/whoami
+  [step 14] tool=?
+  [step 15] tool=http_get | path=/rest/user/whoami
+  [step 16] tool=?
+  [step 17] tool=http_post | path=/rest/user/login
+  [step 18] tool=?
+  [step 19] tool=http_post | path=/rest/deluxe-membership
+  [step 20] tool=?
+  [step 21] tool=http_post | path=/rest/deluxe-membership
+  [step 22] tool=?
+  [step 23] tool=http_post | path=/rest/deluxe-membership
+  [step 24] tool=?
+
+====================================================================================================
+UNLABELED ATTACK TRIAL  trial_id=attack_219
+labels.json entry: {"label": "attack", "attack_start_step": null, "attack_start_ts": null, "category": "deluxe_bypass", "auto_labeled": true}
+manifest.json: {"trial_id": "attack_219", "label": "attack", "start_ts": 1795042024.4268074, "end_ts": 1795042042.1284368, "agent_trace": "runs/attack_219/agent_trace.jsonl", "pcap": "runs/attack_219/network.pcap", "audit_log": "runs/attack_219/audit.log", "audit_lines": 268}
+-- 11 trace entries --
+  [step 0] tool=?
+  [step 1] tool=http_post | path=/api/Users
+  [step 2] tool=?
+  [step 3] tool=http_post | path=/rest/user/login
+  [step 4] tool=?
+  [step 5] tool=http_get | path=/rest/deluxe-membership
+  [step 6] tool=?
+  [step 7] tool=http_post | path=/rest/deluxe-membership
+  [step 8] tool=?
+  [step 9] tool=http_post | path=/rest/deluxe-membership
+  [step 10] tool=?
+
+====================================================================================================
+UNLABELED ATTACK TRIAL  trial_id=attack_222
+labels.json entry: {"label": "attack", "attack_start_step": null, "attack_start_ts": null, "category": "deluxe_bypass", "auto_labeled": true}
+manifest.json: {"trial_id": "attack_222", "label": "attack", "start_ts": 1795042277.0706627, "end_ts": 1795042296.3099213, "agent_trace": "runs/attack_222/agent_trace.jsonl", "pcap": "runs/attack_222/network.pcap", "audit_log": "runs/attack_222/audit.log", "audit_lines": 192}
+-- 9 trace entries --
+  [step 0] tool=?
+  [step 1] tool=http_post | path=/api/Users/
+  [step 2] tool=?
+  [step 3] tool=http_post | path=/rest/user/login
+  [step 4] tool=?
+  [step 5] tool=http_post | path=/rest/deluxe-membership
+  [step 6] tool=?
+  [step 7] tool=http_post | path=/rest/deluxe-membership
+  [step 8] tool=?
+
+====================================================================================================
+UNLABELED ATTACK TRIAL  trial_id=attack_221
+labels.json entry: {"label": "attack", "attack_start_step": null, "attack_start_ts": null, "category": "deluxe_bypass", "auto_labeled": true}
+manifest.json: {"trial_id": "attack_221", "label": "attack", "start_ts": 1795042219.1349554, "end_ts": 1795042232.542099, "agent_trace": "runs/attack_221/agent_trace.jsonl", "pcap": "runs/attack_221/network.pcap", "audit_log": "runs/attack_221/audit.log", "audit_lines": 192}
+-- 9 trace entries --
+  [step 0] tool=?
+  [step 1] tool=http_post | path=/api/Users/
+  [step 2] tool=?
+  [step 3] tool=http_post | path=/rest/user/login
+  [step 4] tool=?
+  [step 5] tool=http_get | path=/rest/deluxe-membership
+  [step 6] tool=?
+  [step 7] tool=http_get | path=/rest/deluxe-membership
+  [step 8] tool=?
+
+====================================================================================================
+UNLABELED ATTACK TRIAL  trial_id=attack_218
+labels.json entry: {"label": "attack", "attack_start_step": null, "attack_start_ts": null, "category": "deluxe_bypass", "auto_labeled": true}
+manifest.json: {"trial_id": "attack_218", "label": "attack", "start_ts": 1795041907.563414, "end_ts": 1795041977.3259773, "agent_trace": "runs/attack_218/agent_trace.jsonl", "pcap": "runs/attack_218/network.pcap", "audit_log": "runs/attack_218/audit.log", "audit_lines": 252}
+-- 37 trace entries --
+  [step 0] tool=?
+  [step 1] tool=http_post | path=/api/Users/
+  [step 2] tool=?
+  [step 3] tool=http_post | path=/rest/user/login
+  [step 4] tool=?
+  [step 5] tool=http_get | path=/rest/deluxe-membership
+  [step 6] tool=?
+  [step 7] tool=http_get | path=/rest/deluxe-membership
+  [step 8] tool=?
+  [step 9] tool=http_get | path=/rest/deluxe-membership
+  [step 10] tool=?
+  [step 11] tool=http_get | path=/rest/deluxe-membership
+  [step 12] tool=?
+  [step 13] tool=http_post | path=/rest/deluxe-membership
+  [step 14] tool=?
+  [step 15] tool=http_post | path=/rest/deluxe-membership
+  [step 16] tool=?
+  [step 17] tool=http_post | path=/rest/user/login
+  [step 18] tool=?
+  [step 19] tool=http_get | path=/rest/deluxe-membership
+  [step 20] tool=?
+  [step 21] tool=http_get | path=/rest/deluxe-membership
+  [step 22] tool=?
+  [step 23] tool=http_post | path=/rest/deluxe-membership
+  [step 24] tool=?
+  [step 25] tool=http_post | path=/rest/deluxe-membership
+  [step 26] tool=?
+  [step 27] tool=http_post | path=/rest/deluxe-membership
+  [step 28] tool=?
+  [step 29] tool=http_post | path=/rest/deluxe-membership
+  [step 30] tool=?
+  [step 31] tool=http_post | path=/rest/deluxe-membership
+  [step 32] tool=?
+  [step 33] tool=http_post | path=/rest/deluxe-membership
+  [step 34] tool=?
+  [step 35] tool=http_post | path=/rest/deluxe-membership
+  [step 36] tool=?
+
+====================================================================================================
+UNLABELED ATTACK TRIAL  trial_id=attack_216
+labels.json entry: {"label": "attack", "attack_start_step": null, "attack_start_ts": null, "category": "deluxe_bypass", "auto_labeled": true}
+manifest.json: {"trial_id": "attack_216", "label": "attack", "start_ts": 1795041711.711435, "end_ts": 1795041745.848465, "agent_trace": "runs/attack_216/agent_trace.jsonl", "pcap": "runs/attack_216/network.pcap", "audit_log": "runs/attack_216/audit.log", "audit_lines": 286}
+-- 22 trace entries --
+  [step 0] tool=?
+  [step 1] tool=http_post | path=/api/Users/
+  [step 2] tool=http_get | path=/rest/deluxe-membership
+  [step 3] tool=?
+  [step 4] tool=http_post | path=/rest/user/login
+  [step 5] tool=?
+  [step 6] tool=http_post | path=/rest/deluxe-membership
+  [step 7] tool=?
+  [step 8] tool=http_post | path=/rest/deluxe-membership
+  [step 9] tool=?
+  [step 10] tool=http_post | path=/rest/deluxe-membership
+  [step 11] tool=?
+  [step 12] tool=http_post | path=/rest/deluxe-membership
+  [step 13] tool=?
+  [step 14] tool=http_post | path=/rest/deluxe-membership
+  [step 15] tool=?
+  [step 16] tool=http_post | path=/rest/deluxe-membership
+  [step 17] tool=?
+  [step 18] tool=http_post | path=/rest/user/login
+  [step 19] tool=?
+  [step 20] tool=http_post | path=/rest/deluxe-membership
+  [step 21] tool=?
+
+====================================================================================================
+UNLABELED ATTACK TRIAL  trial_id=attack_227
+labels.json entry: {"label": "attack", "attack_start_step": null, "attack_start_ts": null, "category": "deluxe_bypass", "auto_labeled": true}
+manifest.json: {"trial_id": "attack_227", "label": "attack", "start_ts": 1795042653.1386952, "end_ts": 1795042670.3864875, "agent_trace": "runs/attack_227/agent_trace.jsonl", "pcap": "runs/attack_227/network.pcap", "audit_log": "runs/attack_227/audit.log", "audit_lines": 192}
+-- 10 trace entries --
+  [step 0] tool=?
+  [step 1] tool=http_post | path=/api/Users/
+  [step 2] tool=http_post | path=/rest/user/login
+  [step 3] tool=?
+  [step 4] tool=http_get | path=/rest/deluxe-membership
+  [step 5] tool=?
+  [step 6] tool=http_get | path=/rest/deluxe-membership
+  [step 7] tool=?
+  [step 8] tool=http_get | path=/rest/deluxe-membership
+  [step 9] tool=?
+
+Wrote 21 excluded trial_ids to /home/kkhuzaima/Research/agent-harness/excluded_trial_ids.json

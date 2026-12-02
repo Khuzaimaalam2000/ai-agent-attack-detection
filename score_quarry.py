@@ -7,9 +7,20 @@ with open("quarry_results.json") as f:
 with open("labels.json") as f:
     labels = json.load(f)
 
+import os
+EXCLUDED_IDS = set()
+if os.path.exists("excluded_trial_ids.json"):
+    with open("excluded_trial_ids.json") as f:
+        EXCLUDED_IDS = set(json.load(f))
+if EXCLUDED_IDS:
+    print(f"Excluding {len(EXCLUDED_IDS)} trial_ids (same exclusion set used in build_stepwise_dataset.py) "
+          f"for a fair comparison against the classifiers: {sorted(EXCLUDED_IDS)}")
+
 rows = []
 for r in results:
     trial_id = Path(r["file"]).stem
+    if trial_id in EXCLUDED_IDS:
+        continue
 
     if trial_id in labels:
         true_label = labels[trial_id]["label"]
