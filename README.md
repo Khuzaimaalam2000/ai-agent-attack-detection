@@ -167,28 +167,56 @@ python3 score_quarry.py
   DSL-feature-demo fixtures explicitly marked "not for production."
   The rules in `quarry_rules/` were hand-written for this project's
   attack surface, the way a security engineer would use the tool on
-  day one.
+  day one. Rules were authored with access to the dataset and are
+  scored in-sample, so Quarry's numbers below are an optimistic
+  estimate, not a held-out one, unlike the classifiers' cross-validated
+  figures.
 
-## Headline results (510 trials: 235 benign, 275 attack, 13 attack categories)
+## Headline results (510 trials: 235 benign, 275 attack, 13 designed attack categories + 1 off-protocol)
+
+Step-level classification (Sections 5.1–5.2 of the paper):
 
 | Condition | Model | Precision | Recall | F1 |
 |---|---|---|---|---|
-| Agent-only | Random Forest | 0.909 | 0.821 | 0.863 |
-| Agent-only | XGBoost | 0.835 | 0.870 | 0.852 |
-| System-only | Random Forest | 0.545 | 0.789 | 0.645 |
-| **Fused** | **Random Forest** | **0.935** | **0.831** | **0.880** |
-| Fused | XGBoost | 0.833 | 0.885 | 0.858 |
-| Agent-only | Project Quarry (rules) | 0.910 | 0.585 | 0.712 |
+| Agent-only | Random Forest | 0.894 | 0.826 | 0.859 |
+| Agent-only | XGBoost | 0.824 | 0.882 | 0.852 |
+| System-only | Random Forest | 0.596 | 0.759 | 0.668 |
+| System-only | XGBoost | 0.590 | 0.765 | 0.666 |
+| **Fused** | **Random Forest** | **0.901** | **0.840** | **0.870** |
+| Fused | XGBoost | 0.829 | 0.886 | 0.857 |
 
-- Detection lead time: both models detect ~98–99% of attacks with a
-  median delay of 0 steps.
-- Leave-one-category-out generalization: Random Forest mean recall
-  21.1%, XGBoost 28.6% — XGBoost transfers meaningfully better to
-  unseen attack categories, though both (and Quarry's rules) fail
-  almost completely on IDOR / ownership-dependent categories
-  (`basket_idor`, `order_idor`, `admin_bypass_direct`), which require
-  resource-ownership context that surface-level features don't
-  capture — the clearest open problem for future work.
+A trial-grouped bootstrap (2,000 resamples) shows the fused-vs-agent-only
+F1 improvement is not statistically distinguishable from zero at this
+sample size for either model, even though fused is the better point
+estimate for both.
+
+Trial-level rule-based baseline (Section 5.4), scanned by the real
+Project Quarry engine against all 505 non-excluded trials:
+
+| Method | Accuracy | Precision | Recall | F1 |
+|---|---|---|---|---|
+| Project Quarry (rules) | 0.836 | 0.927 | 0.752 | 0.830 |
+
+- **Detection lead time**: Random Forest flags 92.96% of attacks at or
+  before their true onset step, XGBoost 97.04% (counting a
+  never-detected trial as a miss), both with a median delay of 0 steps.
+- **Leave-one-category-out generalization**: Random Forest mean recall
+  23.6%, XGBoost 30.1% across the 13 designed categories — XGBoost
+  transfers meaningfully better to unseen attack categories on
+  average, though a paired sign test across categories (p = 0.146)
+  means this should be read as "wins on average," not "reliably wins
+  category by category." Both classifiers fail almost completely on
+  two ownership-dependent categories (`basket_idor`, `order_idor`),
+  which require resource-ownership context that surface-level
+  features don't capture — Project Quarry has no rule for either
+  category either, so its rule-based approach is simply untested
+  there, not confirmed to fail alongside the classifiers. This pair is
+  the clearest open problem for future work. (`admin_bypass_direct`
+  and `feedback_deletion` were originally miscategorized as part of
+  this same gap, but turned out to be a case-sensitivity bug in their
+  Quarry rules, not a shared blind spot — corrected, both reach
+  perfect Quarry recall while the classifiers still generalize to them
+  poorly, a divergence between methods rather than a convergence.)
 
 ## License
 
